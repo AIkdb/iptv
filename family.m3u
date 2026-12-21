@@ -1,5 +1,5 @@
 #EXTM3U
-# 家庭精选 v2 · 2026-12-21 · 40 台
+# 家庭精选 v3 · 2026-12-21 · 50 台
 # 在 Family21 基础上新增：德语 6、法语 4、科技商业 4、音乐 4
 # 全部地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
 
@@ -93,3 +93,24 @@ https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg0079
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
 #EXTINF:-1 group-title="纪录片与演讲",NASA TV
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+
+#EXTINF:-1 group-title="精品新增",NHK World-Japan 日本科技文化（英语）
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 group-title="精品新增",Curiosity Channel 科普纪录
+https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
+#EXTINF:-1 group-title="精品新增",WildEarth 非洲草原直播
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 group-title="精品新增",CCTV-4 欧洲 中文国际
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="精品新增",Arirang TV 韩国文化与音乐
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="精品新增",Euronews English 欧洲视角
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:-1 group-title="精品新增",Al Jazeera English 全球南方视角
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="精品新增",Qello Concerts 现场音乐会
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="精品新增",Movie Music 电影配乐
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="精品新增",DW Español 西班牙语
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
