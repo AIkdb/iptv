@@ -4,14 +4,14 @@
 # 全部地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
 
 #EXTINF:-1 group-title="央视",CCTV1 综合
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15
+#EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV1
 #EXTINF:-1 group-title="央视",CCTV2 财经
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225923/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV5 体育
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227283/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV6 电影频道
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15
+#EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV6
 #EXTINF:-1 group-title="央视",CCTV9 纪录
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225929/index.m3u8
