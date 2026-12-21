@@ -1,0 +1,95 @@
+#EXTM3U
+# 家庭精选 v2 · 2026-12-21 · 39 台
+# 在 Family21 基础上新增：德语 6、法语 4、科技商业 4、音乐 4
+# 全部地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
+
+#EXTINF:-1 group-title="央视",CCTV1 综合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15
+http://101.35.240.114:88/live.php?id=CCTV1
+#EXTINF:-1 group-title="央视",CCTV2 财经
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225923/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV5 体育
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227283/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV6 电影频道
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15
+http://101.35.240.114:88/live.php?id=CCTV6
+#EXTINF:-1 group-title="央视",CCTV9 纪录
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225929/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV10 科教
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225931/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV14 少儿
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225933/index.m3u8
+
+#EXTINF:-1 group-title="国内卫视",厦门卫视
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221226781/index.m3u8
+#EXTINF:-1 group-title="国内卫视",深圳卫视
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227242/index.m3u8
+#EXTINF:-1 group-title="国内卫视",湖南卫视
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227232/index.m3u8
+
+#EXTINF:-1 group-title="青少年素养",金鹰卡通
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227018/index.m3u8
+#EXTINF:-1 group-title="青少年素养",嘉佳卡通
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227230/index.m3u8
+#EXTINF:-1 group-title="青少年素养",福建少儿
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227194/index.m3u8
+#EXTINF:-1 group-title="青少年素养",English Club TV 英语教学
+https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+#EXTINF:-1 group-title="青少年素养",CGTN Documentary 英语纪录
+https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8
+
+#EXTINF:-1 group-title="英语新闻",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 group-title="英语新闻",CNN International
+http://168.228.44.241:9997/play/a073/index.m3u8
+#EXTINF:-1 group-title="英语新闻",France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="德语",DW Deutsch 德国之声
+https://dwamdstream105.akamaized.net/hls/live/2015531/dwstream105/master.m3u8
+#EXTINF:-1 group-title="德语",tagesschau24 德国新闻
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 group-title="德语",ZDF 德国二台
+https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="德语",ZDFinfo 德国资讯
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="德语",3sat 德语文化
+https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+#EXTINF:-1 group-title="德语",ARD-alpha 德国教育
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+#EXTINF:-1 group-title="法语",France 24 Français
+https://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+#EXTINF:-1 group-title="法语",TV5Monde 法语世界
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法语",Franceinfo 法国资讯
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法语",Mezzo 古典与爵士
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
+
+#EXTINF:-1 group-title="科技商业",CNBC Asia 财经
+https://freem3u.xyz/api/live/play.m3u8?vid=9855
+#EXTINF:-1 group-title="科技商业",CNA International 新加坡亚洲新闻
+https://freem3u.xyz/api/live/play.m3u8?vid=112
+#EXTINF:-1 group-title="科技商业",CNA Originals 科技人文
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="科技商业",DW English 科技与欧洲视角
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+
+#EXTINF:-1 group-title="音乐",Stingray Classica 古典乐
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="音乐",Stingray DJAZZ 爵士
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="音乐",Vevo 90s 音乐录影
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+#EXTINF:-1 group-title="音乐",Best of MTV 音乐录影
+https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8
+
+#EXTINF:-1 group-title="纪录片与演讲",TED 演讲精选
+https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+#EXTINF:-1 group-title="纪录片与演讲",BBC Earth
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 group-title="纪录片与演讲",Smithsonian Channel Selects
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+#EXTINF:-1 group-title="纪录片与演讲",NASA TV
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
