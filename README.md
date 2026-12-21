@@ -13,7 +13,7 @@
 
 ## 文件
 
-- `family.m3u` — 40 台 / 9 分组：央视(7)、国内卫视(3)、青少年素养(5)、英语新闻(3)、德语(6)、法语(4)、科技商业(4)、音乐(4)、纪录片与演讲(4)
+- `family.m3u` — 50 台 / 10 分组：央视(7)、国内卫视(3)、青少年素养(5)、英语新闻(3)、德语(6)、法语(4)、科技商业(4)、音乐(4)、纪录片与演讲(4)、精品新增(10：NHK World-Japan / Curiosity / WildEarth / CCTV-4 欧洲 / Arirang / Euronews EN / Al Jazeera EN / Qello / Movie Music / DW Español)
 - `family21.m3u` — 早期 21 台版本，保留备查
 
 ## 说明
