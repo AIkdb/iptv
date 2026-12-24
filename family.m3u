@@ -1,8 +1,8 @@
 #EXTM3U
-# 家庭精选 v3 · 2026-12-21 · 52 条（50 台 + CCTV1/CCTV6 备用源）
+# 家庭精选 v3 · 2026-12-21 · 51 条（49 台 + CCTV1/CCTV6 备用源）
 # 在 Family21 基础上新增：德语 6、法语 4、科技商业 4、音乐 4
 # 旧版地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
-# 2026-12-24：CCTV1 主源改用同域福建移动候选高清地址，待本地 APTV 实测；CCTV6 先保留上一轮未通过实测的候选，备用源保留。
+# 2026-12-24：CCTV1 主源改用同域福建移动候选高清地址，待本地 APTV 实测；CCTV6 先保留上一轮未通过实测的候选，备用源保留。移除 DW Español。
 
 #EXTINF:-1 group-title="央视",CCTV1 综合
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8
@@ -115,5 +115,3 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 group-title="精品新增",Movie Music 电影配乐
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="精品新增",DW Español 西班牙语
-https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
