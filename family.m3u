@@ -2,7 +2,7 @@
 # 家庭精选 v3 · 2026-12-21 · 51 条（49 台 + CCTV1/CCTV6 备用源）
 # 在 Family21 基础上新增：德语 6、法语 4、科技商业 4、音乐 4
 # 旧版地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
-# 2026-12-24：CCTV1 主源改用同域福建移动候选高清地址，待本地 APTV 实测；CCTV6 先保留上一轮未通过实测的候选，备用源保留。移除 DW Español。
+# 2026-12-24：CCTV1 同域福建移动高清地址经用户 APTV 实测通过；CCTV6 依据福建移动已收录的频道编号 3221227137 和已验证域名组合出测试地址，尚未验证；备用源保留。移除 DW Español。
 
 #EXTINF:-1 group-title="央视",CCTV1 综合
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8
@@ -13,7 +13,7 @@ http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225923/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV5 体育
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227283/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV6 电影频道
-http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227137/index.m3u8?servicetype=1
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227137/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV6 电影频道（备用源·境外中转）
 http://192.151.150.154/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV9 纪录
