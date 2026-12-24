@@ -1,20 +1,19 @@
 #EXTM3U
 # 家庭精选 v3 · 2026-12-21 · 52 条（50 台 + CCTV1/CCTV6 备用源）
 # 在 Family21 基础上新增：德语 6、法语 4、科技商业 4、音乐 4
-# 全部地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
+# 旧版地址于 2026-12-21 在本机 macOS 逐条 curl 实测（TED 本机 DNS 解析失败，保留待 iPhone 侧验证）
+# 2026-12-24：CCTV1/CCTV6 主源替换为福建移动候选地址，待本地 APTV 实测；备用源保留。
 
-#EXTINF:-1 group-title="央视" http-user-agent="AptvPlayer-UA",CCTV1 综合
-#EXTVLCOPT:http-user-agent=AptvPlayer-UA
-http://101.35.240.114:88/live.php?id=CCTV1
+#EXTINF:-1 group-title="央视",CCTV1 综合
+http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221225922/index.m3u8?servicetype=1
 #EXTINF:-1 group-title="央视",CCTV1 综合（备用源·境外中转）
 http://192.151.150.154/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV2 财经
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225923/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV5 体育
 http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227283/index.m3u8
-#EXTINF:-1 group-title="央视" http-user-agent="AptvPlayer-UA",CCTV6 电影频道
-#EXTVLCOPT:http-user-agent=AptvPlayer-UA
-http://101.35.240.114:88/live.php?id=CCTV6
+#EXTINF:-1 group-title="央视",CCTV6 电影频道
+http://zterr.hvs.fj.chinamobile.com:6060/PLTV/88888888/224/3221227137/index.m3u8?servicetype=1
 #EXTINF:-1 group-title="央视",CCTV6 电影频道（备用源·境外中转）
 http://192.151.150.154/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV9 纪录
